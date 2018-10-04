@@ -1,0 +1,39 @@
+OS
+* check duplicate of getOS and getVersion with game
+
+Game
+* check duplicate of getOS and getVersion with game
+
+Test
+* Creates a book
+* Prints genre
+* Creates user
+* Test game
+* Testing comments (Matt - Saturday morning)
+* Issue adding reviews to comments
+* Thread not working
+* Show reviews doesn't work
+
+User
+* Tweaks for not enough money/ programming not working (Verity)
+* Try and catch statements and writing exceptions
+
+Comments
+* Matt to work on Saturday morning
+* Verity will then work on Saturday afternoon
+
+Book
+* ok
+
+Magazine
+* Matt to remove genre
+
+Reading
+* ok
+
+Content
+* Matt to test show content
+
+Exceptions
+* Verity to look at through for users
+* Matt to do background reading if have time
