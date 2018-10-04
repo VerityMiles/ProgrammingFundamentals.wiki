@@ -33,6 +33,7 @@ Reading
 
 Content
 * Matt to test show content
+* Matt to test showReadingOfGenre
 
 Exceptions
 * Verity to look at through for users
