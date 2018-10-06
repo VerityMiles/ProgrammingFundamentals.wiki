@@ -23,17 +23,17 @@ Comments
 * Verity will then work on Saturday afternoon
 
 Book
-* ok
+* ok **Y**
 
 Magazine
 * Matt to remove genre  **Y**
 
 Reading
-* ok
+* ok **Y**
 
 Content
 * Matt to test show content **Y**
-* Matt to test showReadingOfGenre
+* Matt to test showReadingOfGenre **Y**
 
 Exceptions
 * Verity to look at through for users
