@@ -19,7 +19,7 @@ User
 * Try and catch statements and writing exceptions
 
 Comments
-* Matt to work on Saturday morning
+* Matt to work on Saturday morning   **Y**
 * Verity will then work on Saturday afternoon
 
 Book
