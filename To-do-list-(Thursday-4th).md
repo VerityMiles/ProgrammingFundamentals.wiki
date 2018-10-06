@@ -12,7 +12,7 @@ Test
 * Testing comments (Matt - Saturday morning) **Y**
 * Issue adding reviews to comments **Y**
 * Thread not working **Y**
-* Show reviews doesn't work
+* Show reviews doesn't work **Y**
 
 User
 * Tweaks for not enough money/ programming not working (Verity)
