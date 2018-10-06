@@ -26,7 +26,7 @@ Book
 * ok
 
 Magazine
-* Matt to remove genre
+* Matt to remove genre  **Y**
 
 Reading
 * ok
