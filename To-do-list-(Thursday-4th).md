@@ -9,9 +9,9 @@ Test
 * Prints genre
 * Creates user
 * Test game
-* Testing comments (Matt - Saturday morning)
-* Issue adding reviews to comments
-* Thread not working
+* Testing comments (Matt - Saturday morning) **Y**
+* Issue adding reviews to comments **Y**
+* Thread not working **Y**
 * Show reviews doesn't work
 
 User
