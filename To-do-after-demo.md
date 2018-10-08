@@ -3,6 +3,7 @@ To do
 * Formatting
 * OS - check duplicate of getOS and getVersion with game
 * Game - check duplicate of getOS and getVersion with game
+* Fix John got Forbes
 
 Extra marks
 * Constructor exception handlers (Verity)
