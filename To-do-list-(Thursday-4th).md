@@ -1,10 +1,10 @@
 
 
 Test
-* Creates a book
-* Prints genre
-* Creates user
-* Test game
+* Creates a book Y
+* Prints genre Y
+* Creates user Y
+* Test game Y
 * Testing comments (Matt - Saturday morning) **Y**
 * Issue adding reviews to comments **Y**
 * Thread not working **Y**
