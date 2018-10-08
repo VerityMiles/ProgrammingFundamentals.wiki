@@ -1,8 +1,4 @@
-OS
-* check duplicate of getOS and getVersion with game
 
-Game
-* check duplicate of getOS and getVersion with game
 
 Test
 * Creates a book
