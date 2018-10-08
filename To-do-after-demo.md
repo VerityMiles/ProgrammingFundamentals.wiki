@@ -1,10 +1,10 @@
 To do
-* Replies - using recursive methods???
-* Formatting
+* Replies - Verity to work on Wednesday night
 * OS - check duplicate of getOS and getVersion with game
 * Game - check duplicate of getOS and getVersion with game
-* Fix John got Forbes
+* Fix John got Forbes/ magazine issue - Matt
+* Formatting - last minute
 
 Extra marks
-* Constructor exception handlers (Verity)
-* Make replies indent
+* Constructor exception handlers - Verity
+* Make replies indent - Matt
