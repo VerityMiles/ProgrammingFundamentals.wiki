@@ -16,4 +16,6 @@ To do
 
 Extra marks
 * Constructor exception handlers - Verity
+1. Try using an IllegalArgumentException - need a hand to work out where to put this
+
 * Make replies indent - Matt
