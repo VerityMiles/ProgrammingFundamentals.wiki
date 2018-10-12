@@ -11,7 +11,7 @@ To do
 
 * OS - check duplicate of getOS and getVersion with game
 * Game - check duplicate of getOS and getVersion with game
-* Fix John got Forbes/ magazine issue - Matt
+* Fix John got Forbes/ magazine issue - Matt   Y
 * Formatting - last minute (sunday)
 
 Extra marks
